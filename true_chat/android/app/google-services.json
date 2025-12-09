@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "438178308578",
+    "project_id": "true-chat-305da",
+    "storage_bucket": "true-chat-305da.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:438178308578:android:fe129e0ea0ebbb953219bb",
+        "android_client_info": {
+          "package_name": "com.example.true_chat"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyArQ-wTA-i7q9McqPRDO8alklsWl1rrBuk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
